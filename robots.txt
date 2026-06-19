@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /soumission-foyer/
+
+Sitemap: https://prix-foyer.ca/sitemap-index.xml
